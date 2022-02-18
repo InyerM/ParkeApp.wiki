@@ -38,6 +38,6 @@ Link: https://drive.google.com/drive/folders/1CemThOlhiTaVU-olMrxaBveRWw4PVqZB?u
 [Inyer Marin Medina](https://github.com/InyerM)
 
 ## Conclusión
-Como ya se dijo, ParkeApp es una app desarrollada con fines educativos, pero no quita que se le metió un empeño y quedó muy bien, para ser primeras experiencias en el entorno de POO.
+Como ya se dijo, ParkeApp es una app desarrollada con fines educativos, pero no quita que se le metió un empeño y quedó muy bien, para ser primeras experiencias en el entorno de POO. Cualquier dato u opinión es bienvenida, gracias.
 
 
